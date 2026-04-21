@@ -42,7 +42,7 @@
         .marker-tr { border: 2px solid #00BFFF; } .marker-tr::after { background-color: #00BFFF; }
         .marker-hz { border: 2px solid #FFA500; } .marker-hz::after { background-color: #FFA500; }
         
-        .main-marker-label { position: absolute; top: -35px; left: 50%; transform: translateX(-50%); width: max-content; border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 5px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; text-shadow: 0px 0px 5px black; background: rgba(0,0,0,0.8); padding: 5px 10px; border-radius: 4px; text-align: center; }
+        .main-marker-label { position: absolute; top: -35px; left: 50%; transform: translateX(-50%); width: max-content; border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 5px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; text-shadow: 0px 0px 5px black; background: rgba(0,0,0,0.8); padding: 5px 10px; border-radius: 4px; text-align: center; color: white; }
 
         .node-marker { width: 18px; height: 18px; background-color: rgba(20,20,20,0.8); border: 2px solid #FFA500; border-radius: 50%; cursor: pointer; position: relative; opacity: 0; transition: opacity 0.5s, transform 0.3s; z-index: 5;}
         .node-marker:hover { transform: scale(1.3); background-color: #FFA500; }
@@ -129,6 +129,39 @@
         .sub-card h4 { margin: 0 0 15px 0; color: #ccc; font-size: 15px;}
         .dl-btn { background: rgba(0,191,255,0.1); color: #00BFFF; padding: 5px 15px; border-radius: 20px; font-size: 12px; font-weight: bold; border: 1px solid #00BFFF; transition: 0.3s; display: inline-block;}
         .data-card:hover .dl-btn { background: #00BFFF; color: white;}
+        /* =========================================
+           KATMAN 4: RİSK ANALİZ PANELİ
+           ========================================= */
+        #risk-analysis-section { width: 100vw; min-height: 100vh; background: linear-gradient(to bottom, #0b0c10, #14161c); padding: 50px; box-sizing: border-box; border-top: 2px solid #8B0000; display: flex; flex-direction: column; position: relative; }
+        
+        .risk-legend-container { display: flex; gap: 20px; margin-top: 20px; flex-wrap: wrap; }
+        .risk-legend-card { flex: 1; min-width: 200px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; border-top-width: 3px; border-top-style: solid; }
+        .risk-legend-card h4 { margin: 0 0 10px 0; display: flex; align-items: center; gap: 10px; font-size: 15px;}
+        .risk-legend-card p { margin: 0; font-size: 13px; color: #aaa; line-height: 1.5; }
+        
+        .legend-critical { border-top-color: #8B0000; }
+        .legend-disaster { border-top-color: #ff4444; }
+        .legend-high { border-top-color: #FFA500; }
+        .legend-manageable { border-top-color: #00BFFF; }
+
+        .risk-matrix { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 40px; }
+        .risk-matrix th, .risk-matrix td { border: 1px solid rgba(255,255,255,0.1); padding: 20px; vertical-align: top; }
+        .risk-matrix th { background: rgba(255,255,255,0.03); color: white; font-size: 16px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
+        .risk-matrix td { background: rgba(0,0,0,0.3); font-size: 14px; color: #ccc; line-height: 1.6; position: relative; padding-top: 45px; }
+        
+        .risk-badge { position: absolute; top: 15px; right: 15px; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: white; border: 1px solid; }
+        .badge-critical { background: rgba(139,0,0,0.2); border-color: #8B0000; color: #ff6666; text-shadow: 0 0 5px rgba(255,102,102,0.8); box-shadow: 0 0 10px rgba(139,0,0,0.5); }
+        .badge-disaster { background: rgba(255,68,68,0.1); border-color: #ff4444; color: #ff4444; box-shadow: 0 0 10px rgba(255,68,68,0.3); }
+        .badge-high { background: rgba(255,165,0,0.1); border-color: #FFA500; color: #FFA500; }
+        .badge-manageable { background: rgba(0,191,255,0.1); border-color: #00BFFF; color: #00BFFF; }
+        
+        #risk-detail-card { width: 100%; max-width: 800px; margin: 0 auto 40px auto; background: rgba(25, 25, 30, 0.9); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 25px; box-sizing: border-box; display: none; transition: 0.3s; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .rd-header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 15px; }
+        .rd-title { font-size: 14px; color: #888; text-transform: uppercase; letter-spacing: 2px; margin: 0 0 5px 0; }
+        .rd-param { font-size: 22px; color: #fff; margin: 0; font-weight: bold; }
+        .rd-badge { padding: 6px 15px; border-radius: 20px; font-size: 13px; font-weight: bold; letter-spacing: 1px; color: white; border: 1px solid; }
+        .rd-desc { font-size: 15px; color: #ccc; line-height: 1.6; margin: 0 0 15px 0; }
+        .rd-score { font-size: 14px; color: #fff; display: flex; align-items: center; gap: 8px; }
     </style>
 </head>
 <body>
@@ -139,6 +172,7 @@
             <a onclick="scrollToSection('map-wrapper')" class="nav-link active" id="nav-home">Ana Sayfa</a>
             <a onclick="scrollToSection('dashboard-section')" class="nav-link" id="nav-sim">Detaylı Simülasyon</a>
             <a onclick="scrollToSection('choropleth-section')" class="nav-link" id="nav-choro">Choropleth Map</a>
+            <a onclick="scrollToSection('risk-analysis-section')" class="nav-link" id="nav-risk">Havza Risk Analizi</a>
             <a onclick="scrollToSection('report-section')" class="nav-link" id="nav-report">Akademik Rapor</a>
             <a onclick="scrollToSection('contact-section')" class="nav-link" id="nav-contact">İletişim</a>
             <a onclick="scrollToSection('data-section')" class="nav-link" id="nav-data">Veriler</a>
@@ -227,6 +261,55 @@
         </style>
 
         <div id="choro-echarts-container" style="width: 100%; flex-grow: 1; min-height: 50vh; background: rgba(0,0,0,0.3); border-radius: 10px; border: 1px solid rgba(255,255,255,0.05); margin-top: 20px;"></div>
+        <button class="scroll-down-btn" style="bottom: 20px; border-color: #8B0000; color: #ff6666;" onclick="scrollToSection('risk-analysis-section')">⇩ Havza Risk Analizi</button>
+    </div>
+
+    <!-- =========================================
+         KATMAN 4: RİSK ANALİZ PANELİ
+         ========================================= -->
+    <div id="risk-analysis-section">
+        <div class="dash-header">
+            <h2>Havza Risk Analizi ve Parametrik Değerlendirme</h2>
+            <button class="scroll-up-btn" onclick="scrollToSection('choropleth-section')">⮝ Choropleth Haritasına Dön</button>
+        </div>
+        
+        <!-- Legend Cards -->
+        <div class="risk-legend-container" style="margin-bottom: 20px;">
+            <div class="risk-legend-card legend-critical">
+                <h4 style="color: #ff6666;">Kritik-Afet Riski</h4>
+                <p>Geri döndürülemez çevresel deformasyonun (örn. obruk oluşumu) yaşandığı, ekolojik çöküş sınırının aşıldığı hidrolojik faz.</p>
+            </div>
+            <div class="risk-legend-card legend-disaster">
+                <h4 style="color: #ff4444;">Afet Boyutu</h4>
+                <p>Toplam su potansiyelinin sistemsel yenilenme hızının ötesinde tüketildiği, kalıcı kuraklığın başladığı evre.</p>
+            </div>
+            <div class="risk-legend-card legend-high">
+                <h4 style="color: #FFA500;">Yüksek Risk</h4>
+                <p>Kullanılabilir rezervlerin sınırında olunan, iklimsel anomalilere ve mevsimsel sapmalara karşı aşırı kırılgan durum.</p>
+            </div>
+            <div class="risk-legend-card legend-manageable">
+                <h4 style="color: #00BFFF;">Yönetilebilir Baskı</h4>
+                <p>Sektörel tahsisat stresi bulunsa da ekolojik akışın (cansuyu) regülasyonlar sayesinde minimum seviyede korunduğu aşama.</p>
+            </div>
+        </div>
+
+        <!-- Interactive Chart -->
+        <div id="risk-echarts-container" style="width: 100%; height: 500px; margin-top: 40px; background: rgba(0,0,0,0.3); border-radius: 10px; border: 1px solid rgba(255,255,255,0.05); padding: 20px; box-sizing: border-box;"></div>
+        
+        <!-- Interactive Detail Card -->
+        <div id="risk-detail-card">
+            <div class="rd-header">
+                <div>
+                    <h4 class="rd-title" id="rd-basin-name">LÜTFEN GRAFİKTEN BİR SÜTUN SEÇİNİZ</h4>
+                    <h2 class="rd-param" id="rd-param-name">-</h2>
+                </div>
+                <div class="rd-badge" id="rd-badge" style="background: rgba(255,255,255,0.1); border-color: #888; color: #888;">Seçim Bekleniyor</div>
+            </div>
+            <p class="rd-desc" id="rd-desc">Akademik değerlendirme detaylarını görüntülemek için grafikteki herhangi bir çubuğun üzerine gelin.</p>
+            <div class="rd-score">
+                <span style="color: #ff4444; font-size: 18px;">⚠</span> Risk Skoru: <strong id="rd-score-value">%0</strong>
+            </div>
+        </div>
         <button class="scroll-down-btn" style="bottom: 20px; border-color: #bb86fc; color: #bb86fc;" onclick="scrollToSection('report-section')">⇩ Akademik Rapor</button>
     </div>
 
@@ -3402,70 +3485,227 @@ const basinData = {
         
         const panelContents = {
             'Konya Kapalı Havzası': {
-                'Obruk Hassasiyeti': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#ff4444; margin-top:0;">Kritik Obruk Oluşum Riski</h3>
-                    <p style="font-size:14px; line-height:1.5;">Yer altı sularındaki devasa düşüş, karstik boşlukların üstündeki basıncı yok etmektedir. 2025-2030 LSTM simülasyonları yüksek risk uyarıyor.</p>
-                    <div id="mini-chart-obruk" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: AFAD Obruk Duyarlılık Haritası (2022) & LSTM Projeksiyonu</div>
+                'Tarımsal Su Stresi': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#00BFFF; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Tarımsal Su Stresi Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Konya Kapalı Havzası'nın yıllık yenilenebilir güvenli su kapasitesi 4.36 milyar m³ seviyesindedir. Ancak güncel fiili tüketim, bu sürdürülebilirlik sınırını dramatik ölçüde aşarak yıllık ortalama 6.5 milyar m³'e ulaşmıştır.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Sistemdeki bu devasa su açığının temel nedeni, kontrol edilemeyen ve sayısı 115.000'i bulan kaçak yeraltı suyu kuyularıdır. Yalnızca bu izinsiz kuyular aracılığıyla her yıl yaklaşık 2.375 milyar m³ su rezervlerden fazladan çekilmektedir. Bu aşırı ve plansız tarımsal tüketim, Karasal Su Depolama (TWSA) seviyelerini tüketmekte ve havza genelinde geri döndürülemez jeodezik deformasyonlara (obruk oluşumlarına) zemin hazırlamaktadır.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">KOSKİ ve KOSAM Havza Su Yönetimi Raporları.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-obruk" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`,
-                'Tarımsal Su Arzı': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#FFA500; margin-top:0;">Şiddetli Tarımsal Su Açığı</h3>
-                    <p style="font-size:14px; line-height:1.5;">Şeker pancarı ve yonca gibi su tüketimi yüksek tarım, yeraltı suyu beslenmesinin katbekat üzerinde tüketime neden olmaktadır.</p>
-                    <div id="mini-chart-tarim" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: DSİ Yeraltı Suyu Tahsis Raporları & FAO Su Stresi Endeksi</div>
+                'Yer Altı Suyu (YAS) Çekilim Hızı': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#FFA500; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">YAS Çekilim Hızı Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Türkiye’nin en büyük kapalı havzası olan Konya, yeraltı sularındaki dramatik çekilme nedeniyle ciddi bir ekolojik risk altındadır. TEMA Vakfı verilerine göre havzada sulu tarım alanlarının son 10 yılda %40 artması, su bütçesini sürdürülemez bir noktaya taşımıştır. Bu kontrolsüz kullanım devam ederse, havzanın 50 yıl içinde tarım yapılamaz hale geleceği öngörülmektedir.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Yıllık ve Toplam Kayıp:</b> Aşırı sulama nedeniyle yeraltı su seviyesi yıllık ortalama 70 cm ile 1 metre arasında düşmektedir. 1974-2009 yılları arasında 20-25 metre olan toplam çekilme, güncel akademik verilere göre bazı bölgelerde 40 metreyi aşmıştır.</li>
+                                    <li style="margin-bottom:5px;"><b>Su İhtiyacı Dengesi:</b> Bölgenin yıllık yağış ortalaması 283,9 mm iken, şeker pancarı gibi yaygın ürünlerin su ihtiyacı 825 mm'dir; bu açık tamamen yeraltı sularından karşılanmaktadır.</li>
+                                    <li><b>Obruk Oluşumu:</b> Yeraltı suyunun hızla çekilmesi, kireçtaşı tabakalarının çökmesine yol açarak havzada her yıl onlarca yeni obruk oluşumunu tetiklemektedir.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Üstün, A., vd. (2007). Konya Kapalı Havzasında Yeraltı Suyu Çekilmesi ve Olası Sonuçların Jeodezik Yöntemlerle İzlenmesi, TEMA Vakfı CROP-MAL Projesi (Sürdürülebilir Arazi Yönetimi) Raporu.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-tarim" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`,
-                'Jeodezik Çökme': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#00BFFF; margin-top:0;">SAR İnterferometrisi Çökme Bulguları</h3>
-                    <p style="font-size:14px; line-height:1.5;">Uydu bazlı interferometrik veriler, TWSA düşüşüyle birebir orantılı olarak havzada yıllık 5 - 12 cm arasında topoğrafik çökme (subsidence) yaşandığını doğrulamaktadır.</p>
-                    <div id="mini-chart-cokme" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: ESA Sentinel-1 InSAR Verileri</div>
+                'Yüzey Suyu ve Akım Kaybı': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#ff4444; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Yüzey Suyu ve Akım Kaybı Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Konya Kapalı Havzası (KKH), sularını denize boşaltamayan, iç drenajlı bir yapıya sahiptir. Havzanın yıllık yağış ortalaması 283,9 mm iken, açık su yüzeylerinden gerçekleşen buharlaşma bu miktarın çok üzerindedir. Bu durum, Karasal Su Depolama (TWSA) bütçesinde yüzey suyunun payını her geçen yıl azaltmaktadır.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Mavi Tünel (Göksu Transferi):</b> Havzanın yüzey suyu yetersizliğini gidermek amacıyla Akdeniz'e dökülen suların bir kısmı, Mavi Tünel vasıtasıyla havzaya aktarılmaktadır. Yıllık tahsis hedefi yaklaşık 414 milyon metreküp seviyesindedir.</li>
+                                    <li style="margin-bottom:5px;"><b>Yüzey Akışının Kesilmesi:</b> Havzada sulu tarım alanlarının son 10 yılda %40 artması, yüzey sularının doğal yataklarından tarımsal kanallara çekilmesine neden olmuştur. Bu durum Tuz Gölü, Beyşehir ve Akşehir gibi sulak alanların beslenimini kritik seviyede düşürmektedir.</li>
+                                    <li><b>Buharlaşma Kaybı:</b> Havzadaki baraj ve gölet yüzeyleri, yüksek sıcaklıklar nedeniyle her yıl milyonlarca metreküp suyun sisteme dahil olamadan atmosfere karışmasına sebep olan bir "kayıp yüzeyi" oluşturmaktadır.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">T.C. Tarım ve Orman Bakanlığı, KKH Nehir Havzası Yönetim Planı. DSİ, KOP Mavi Tünel İşletme Raporları. TEMA Vakfı, CROP-MAL Projesi Sonuç Bildirgesi.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-cokme" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`
             },
             'Kızılırmak Havzası': {
-                'Akış Rejimi': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#00BFFF; margin-top:0;">Değişen Nehir Akış Dinamikleri</h3>
-                    <p style="font-size:14px; line-height:1.5;">Kar erimelerinin (snowmelt) öne kayması ve baz akışların düşmesi, Kızılırmak debisinde dramatik kayıplar yaratıyor. Pik debi noktası Mart ayına kaymıştır.</p>
-                    <div id="mini-chart-akis" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: EİE Nehir Akım Gözlem İstasyonları Verisi</div>
+                'Tarımsal Su Stresi': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#00BFFF; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Tarımsal Su Stresi Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Kızılırmak Havzası’nın toplam su potansiyeli 8.782,68 hm³ iken, teknik ve ekonomik olarak kullanılabilir su potansiyeli 7.890,70 hm³ olarak belirlenmiştir. Havzadaki tarımsal faaliyetler, bu potansiyelin %75'inden fazlasını doğrudan kullanmakta ve su bütçesi üzerinde ana baskı unsuru oluşturmaktadır.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Buharlaşma ve İletim Kayıpları:</b> Havza su bütçesi hesaplamalarında göl, baraj ve gölet yüzeylerinden gerçekleşen net buharlaşma yıllık 465,61 hm³ gibi ciddi bir seviyededir. Açık kanal sulama sistemleri nedeniyle tarlaya ulaşana kadar yaşanan kayıplar, kullanılabilir suyun verimini düşürmektedir.</li>
+                                    <li style="margin-bottom:5px;"><b>Havzalar Arası Transfer:</b> Havzadan diğer bölgelere yapılan yıllık 28,82 hm³ su transferi ve mevcut suyun %75'inin tarıma ayrılması, özellikle kurak dönemlerde Karasal Su Depolama (TWSA) bütçesinde sektörel bir daralmaya yol açmaktadır.</li>
+                                    <li><b>Sürdürülebilirlik Riski:</b> Toplam potansiyelin sınırına yaklaşan tarımsal kullanım, aşağı havzadaki (Bafra ve Çarşamba ovaları) ekosistem suyu ihtiyacı ile tarımsal sulama arasında hassas bir denge stresi yaratmaktadır.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">T.C. Tarım ve Orman Bakanlığı SYGM - Kızılırmak Havzası Nehir Havzası Yönetim Planı (Tablo 10: Mevcut Su Potansiyeli).</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-akis" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`,
-                'Toprak Nemi Doygunluğu': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#FFA500; margin-top:0;">Kök Bölgesi Nemi (Root Zone) Düşüşü</h3>
-                    <p style="font-size:14px; line-height:1.5;">ERA5 veri seti, tahıl tarımını ayakta tutan toprak nemi doygunluğunun solma noktasına (wilting point) gerilediğini göstermektedir.</p>
-                    <div id="mini-chart-nem" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: ECMWF ERA-Land & SMAP Uydu Gözlemleri</div>
+                'Yer Altı Suyu (YAS) Çekilim Hızı': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#FFA500; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">YAS Çekilim Hızı Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Kızılırmak Havzası'nın emniyetli yeraltı suyu işletme rezervi 1.794,28 hm³ olarak belirlenmiş olup, bu miktar havzanın toplam su potansiyelinin yaklaşık %20'sine tekabül etmektedir. Yeraltı suyu, özellikle yüzey sularının yetersiz kaldığı iç kesimlerdeki tarımsal üretim için stratejik bir yedek rezerv görevi görmektedir.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Rezerv Kullanım Oranı:</b> Havza genelinde yeraltı suyundan fiili çekim miktarı yaklaşık 691,07 hm³ seviyesindedir. Bu miktar emniyetli rezerv sınırları içerisinde görünse de, tarımsal su talebinin %75'i bulması kurak periyotlarda bu rezerv üzerindeki baskıyı hızla artırmaktadır.</li>
+                                    <li style="margin-bottom:5px;"><b>İklimsel Hassasiyet:</b> Yüzey suyu potansiyelindeki azalmalar ve yüksek buharlaşma oranları (yıllık 465,61 hm³), çiftçileri ikincil kaynak olarak yeraltı suyuna yöneltmekte; bu durum TWSA bütçesinde yerel bazlı negatif anomalilere yol açmaktadır.</li>
+                                    <li><b>Beslenim ve Deşarj Dengesi:</b> Havzadaki yeraltı suyu beslenimi büyük oranda yağışlara bağlıdır; ancak yağışın buharlaşma karşısındaki yetersizliği, yeraltı suyu rezervlerinin yenilenme hızını baskılayarak uzun vadeli sürdürülebilirlik riski oluşturmaktadır.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">T.C. Tarım ve Orman Bakanlığı SYGM - Kızılırmak Havzası Nehir Havzası Yönetim Planı.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-nem" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`,
-                'Ekosistem Canlılığı': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#ff4444; margin-top:0;">Sulak Alan Stresi ve Biyoçeşitlilik</h3>
-                    <p style="font-size:14px; line-height:1.5;">İç havzadaki sulak alanların (Sultan Sazlığı vb.) su seviyesindeki azalma, tuzluluğu artırmakta ve göçmen kuşların habitatını yok etmektedir.</p>
-                    <div id="mini-chart-ekosistem" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: Ramsar Alanları Durum Raporu</div>
+                'Yüzey Suyu ve Akım Kaybı': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#ff4444; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Yüzey Suyu ve Akım Kaybı Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Kızılırmak'ta yüzey suyu kaybı, resmi "Mevcut Su Potansiyeli" tablolarında net buharlaşma ve ekosistem payı olarak belgelenmiştir.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Net Buharlaşma:</b> Baraj ve gölet yüzeylerinden gerçekleşen yıllık net buharlaşma miktarı 465,61 hm³'tür.</li>
+                                    <li style="margin-bottom:5px;"><b>Ekolojik Akış (Cansuyu):</b> Nehir yatağındaki doğal yaşamın korunması için yıllık 1.048,26 hm³ suyun akışta kalması zorunlu tutulmuştur; bu miktar sulama payını doğrudan etkilemektedir.</li>
+                                    <li><b>Havzalar Arası Transfer:</b> Havzadan diğer bölgelere yıllık 28,82 hm³ su çıkışı yapılmaktadır.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">T.C. Tarım ve Orman Bakanlığı SYGM, Kızılırmak Havzası Nehir Havzası Yönetim Planı.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-ekosistem" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`
             },
             'Fırat-Dicle Havzası': {
-                'Hidroelektrik Enerji': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#00BFFF; margin-top:0;">Rezervuar Kayıpları ve Enerji Üretimi</h3>
-                    <p style="font-size:14px; line-height:1.5;">Atatürk ve Keban gibi devasa baraj göllerindeki hacimsel daralma, türbin verimliliklerini düşürmektedir.</p>
-                    <div id="mini-chart-enerji" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: TEİAŞ Elektrik Üretim Kapasite Raporları</div>
+                'Tarımsal Su Stresi': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#00BFFF; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Tarımsal Su Stresi Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Güneydoğu Anadolu Projesi'nin (GAP) temel eksenini oluşturan sulama yatırımlarında, 2024 yılı sonu itibarıyla 675.250 hektar alan sulamaya açılmıştır. Bu rakam, projenin nihai hedefi olan 1,1 milyon hektarın yaklaşık %60,8'ine ulaşıldığını göstermektedir. Ancak depolama yapıları (barajlar) %91,2 oranında tamamlanmışken, sulama şebekelerinin geriden gelmesi havzada bir "su kullanım baskısı" yaratmaktadır.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Sulama Açığı ve Şebeke Gecikmesi:</b> Planlanan 1,1 milyon hektarlık hedefe ulaşmak için hala yaklaşık 436.000 hektarlık bir alanın şebeke inşaatına ihtiyacı vardır. Barajlarda su tutulmasına rağmen tarlalara ulaştırılamaması, mevcut sulanan alanlarda aşırı su kullanımına ve verimsiz sulama pratiklerine yol açmaktadır.</li>
+                                    <li style="margin-bottom:5px;"><b>Enerji-Tarım Rekabeti:</b> 2024 yılında Türkiye'nin hidrolik enerjisinin %27,6'sı (20,6 milyar kWh) bu havzadan karşılanmıştır. Bu devasa enerji üretimi, özellikle kurak dönemlerde suyun tarımsal sulama için mi yoksa türbinler için mi kullanılacağı konusunda sektörel bir stres (Conflict of Use) yaratmaktadır.</li>
+                                    <li><b>Sosyo-Ekonomik Baskı:</b> Bölge nüfusunun ülke içindeki payı %11,1'e yükselmiş, hayvancılık faaliyetleri (küçükbaş sayısı 10 milyonu aşmıştır) devasa artış göstermiştir. Artan nüfus ve hayvansal üretim, tarımsal su bütçesi üzerinde Konya havzasındakine benzer bir "kısıtlı kaynak-yüksek talep" stresi oluşturmaktadır.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">2024-2028 GAP Eylem Planı ve GAP İdaresi 2024 Sonu Güncel Verileri.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-enerji" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`,
-                'Toplam Su Hacmi': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#FFA500; margin-top:0;">Kitlesel Hacim Kaybı (km³)</h3>
-                    <p style="font-size:14px; line-height:1.5;">2002-2025 arasında havzadan devasa boyutta tatlı su yitirilmiş olup, kuraklık kümülatif olarak hızlanmaktadır.</p>
-                    <div id="mini-chart-hacim" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: NASA GRACE-FO Tellus Veri Seti</div>
+                'Yer Altı Suyu (YAS) Çekilim Hızı': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#FFA500; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">YAS Çekilim Hızı Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Fırat-Dicle Havzası, Türkiye’nin en zengin yerüstü su potansiyeline sahip olmasına rağmen, sulama altyapısındaki gecikmeler nedeniyle yeraltı suları üzerinde ciddi bir baskı oluşmaktadır. GAP kapsamında enerji yatırımları %91,2 gibi yüksek bir oranda tamamlanmışken, sulama şebekelerinin %60,8 seviyesinde kalması çiftçileri derin sondajlara ve yeraltı suyuna yöneltmektedir.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Sondaj Bağımlılığı:</b> Sulama ana kanallarının tarlalara ulaşmadığı üst platolarda, tarımsal üretimin devamlılığı tamamen yeraltı suyu çekimine bağlı hale gelmiştir.</li>
+                                    <li style="margin-bottom:5px;"><b>TWSA ve Negatif Anomaliler:</b> Yüzey sularının yetersiz kaldığı kurak dönemlerde yapılan aşırı çekimler, bölgenin GRACE uydu verilerinde sürekli negatif değerler göstermesinin temel nedenidir.</li>
+                                    <li style="margin-bottom:5px;"><b>Mülkiyet ve Teknoloji:</b> Bölgedeki çiftçilerin %81,5'inin 10 hektardan küçük topraklara sahip olması, basınçlı sulama sistemlerine geçişi zorlaştırmaktadır.</li>
+                                    <li><b>Enerji-Tarım Rekabeti:</b> Hidroelektrik enerji hedefi, kurak yıllarda suyun enerjiye ayrılmasına ve tarımda yeraltı suyuna stresin artmasına yol açar.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">T.C. GAP Bölge Kalkınma İdaresi, GAP 2024 Sonu Güncel Durum ve Eylem Planı Verileri, Su Politikaları Derneği (SPD).</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-hacim" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`,
-                'Hidro-Politik Risk': `<div style="text-align:left; padding: 10px;">
-                    <h3 style="color:#ff4444; margin-top:0;">Sınıraşan Sular Güvenliği</h3>
-                    <p style="font-size:14px; line-height:1.5;">Debideki iklimsel azalma, Suriye ve Irak gibi alt kıyıdaş ülkelerle yaşanan tahsisat krizini derinleştirmektedir.</p>
-                    <div id="mini-chart-politik" style="width: 100%; height: 220px; margin-top: 10px;"></div>
-                    <div style="font-size: 11px; color: #888; text-align: right; margin-top: 10px;">Kaynak: IPCC İklim Değişikliği (2021) Bölgesel Güvenlik Raporu</div>
+                'Yüzey Suyu ve Akım Kaybı': `<div style="text-align:left; padding: 10px; overflow-y: auto; max-height: 450px;">
+                    <h3 style="color:#ff4444; margin-top:0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px;">Yüzey Suyu ve Akım Kaybı Analizi</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;">
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 68, 68, 0.1); color: #ff4444; width: 30%;">Durum Özeti</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">Türkiye'nin en yüksek yüzey akışına sahip havzasında kayıplar, suyun miktarıyla değil; devasa baraj göllerindeki buharlaşma ve sulama iletim hatlarındaki verimsizliklerle ilgilidir.</td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(255, 165, 0, 0.1); color: #FFA500;">Kritik Veriler ve Bulgular</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">
+                                <ul style="margin:0; padding-left:20px;">
+                                    <li style="margin-bottom:5px;"><b>Rezervuar Yüzeyi Kayıpları:</b> Atatürk, Keban ve Karakaya gibi devasa barajların toplam yüzey alanından her yıl yaklaşık 2 milyar m³ su buharlaşmaktadır.</li>
+                                    <li style="margin-bottom:5px;"><b>İletim Altyapısı:</b> 2024 sonu verilerine göre 1.496.265 metre ana kanal uzunluğuna ulaşılan havzada, açık kanal sistemleri nedeniyle tarlaya ulaşana kadar ciddi oranda akım kaybı yaşanmaktadır.</li>
+                                    <li><b>Hidroelektrik Etkisi:</b> Türkiye enerji üretiminin %27,6'sını karşılayan bu havzada, suyun barajlarda enerji için önceliklendirilmesi, sulama mevsiminde nehir yatağı akışında (runoff) yapay bir daralma yaratmaktadır.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; text-align: left; background: rgba(0, 191, 255, 0.1); color: #00BFFF;">Veri Doğrulama</th>
+                            <td style="border: 1px solid rgba(255,255,255,0.1); padding: 8px; color: #ddd;">T.C. GAP Bölge Kalkınma İdaresi Başkanlığı, GAP 2024 Yılı Faaliyet ve Durum Raporu.</td>
+                        </tr>
+                    </table>
+                    <div id="mini-chart-politik" style="width: 100%; height: 200px; margin-top: 15px;"></div>
                 </div>`
             }
         };
 const basinMenuItems = {
-            'Konya Kapalı Havzası': ['Obruk Hassasiyeti', 'Tarımsal Su Arzı', 'Jeodezik Çökme'],
-            'Kızılırmak Havzası': ['Akış Rejimi', 'Toprak Nemi Doygunluğu', 'Ekosistem Canlılığı'],
-            'Fırat-Dicle Havzası': ['Hidroelektrik Enerji', 'Toplam Su Hacmi', 'Hidro-Politik Risk']
+            'Konya Kapalı Havzası': ['Tarımsal Su Stresi', 'Yer Altı Suyu (YAS) Çekilim Hızı', 'Yüzey Suyu ve Akım Kaybı'],
+            'Kızılırmak Havzası': ['Tarımsal Su Stresi', 'Yer Altı Suyu (YAS) Çekilim Hızı', 'Yüzey Suyu ve Akım Kaybı'],
+            'Fırat-Dicle Havzası': ['Tarımsal Su Stresi', 'Yer Altı Suyu (YAS) Çekilim Hızı', 'Yüzey Suyu ve Akım Kaybı']
         };
 
         basins.forEach(basin => {
@@ -3607,37 +3847,37 @@ const basinMenuItems = {
             let opt = {};
             
             if(basinName === 'Konya Kapalı Havzası') {
-                if(label === 'Obruk Hassasiyeti') {
+                if(label === 'Tarımsal Su Stresi') {
                     domId = 'mini-chart-obruk';
-                    opt = { tooltip: {formatter: '{a} <br/>{b} : {c}%'}, series: [{ name: 'Risk Seviyesi', type: 'gauge', radius: '85%', center: ['50%', '55%'], progress: {show: true, width: 15, itemStyle: {color: '#ff4444'}}, detail: {valueAnimation: true, formatter: '{value}%', color: '#fff', offsetCenter: [0, '40%']}, title: {offsetCenter: [0, '80%'], color: '#aaa', fontSize: 13}, data: [{value: 85, name: 'Çökme Riski'}], axisLine: {lineStyle: {width: 15}} }] };
-                } else if(label === 'Tarımsal Su Arzı') {
+                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['Kapasite (Güvenli)', 'Fiili Tüketim'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Milyar m³', axisLabel: {color: '#ddd'}, min: 0, max: 8, interval: 2}, series: [{type: 'bar', barWidth: '40%', data: [{value: 4.36, itemStyle: {color: '#00BFFF'}}, {value: 6.5, itemStyle: {color: '#ff4444'}}], label: {show:true, position:'top', color:'#fff'} }] };
+                } else if(label === 'Yer Altı Suyu (YAS) Çekilim Hızı') {
                     domId = 'mini-chart-tarim';
-                    opt = { tooltip: {}, xAxis: {type: 'category', data: ['Arz (Recharge)', 'Talep (Tüketim)'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Milyar m³', axisLabel: {color: '#ddd'}}, series: [{type: 'bar', data: [{value: 1.8, itemStyle: {color: '#00BFFF'}}, {value: 4.5, itemStyle: {color: '#ff4444'}}], label: {show:true, position:'top', color:'#fff'} }] };
-                } else if(label === 'Jeodezik Çökme') {
+                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['1974', '1984', '1994', '2004', '2014', '2024'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Çekilme (m)', inverse: true, axisLabel: {color: '#ddd'}}, series: [{name: 'Kümülatif Kayıp', type: 'line', data: [2, 5, 12, 22, 32, 42], smooth: true, itemStyle: {color: '#FFA500'}, lineStyle: {width: 3}, areaStyle: {color: 'rgba(255, 165, 0, 0.3)'} }] };
+                } else if(label === 'Yüzey Suyu ve Akım Kaybı') {
                     domId = 'mini-chart-cokme';
-                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['2018','2020','2022','2024','2026(Prj)'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Çökme (cm)', inverse: true, axisLabel: {color: '#ddd'}}, series: [{type: 'line', data: [3, 5.5, 7.2, 9.8, 12.5], smooth: true, itemStyle: {color: '#FFA500'}, lineStyle: {width: 3}, areaStyle: {color: 'rgba(255, 165, 0, 0.3)'} }] };
+                    opt = { tooltip: {trigger: 'item'}, series: [{type: 'pie', radius: ['40%', '70%'], itemStyle: {borderRadius: 5, borderColor: '#fff', borderWidth: 2}, label: {color:'#ddd'}, data: [{value: 65, name: 'Buharlaşma Kaybı', itemStyle:{color:'#ff4444'}}, {value: 35, name: 'Faydalı Akış', itemStyle:{color:'#00BFFF'}}] }] };
                 }
             } else if(basinName === 'Kızılırmak Havzası') {
-                if(label === 'Akış Rejimi') {
+                if(label === 'Tarımsal Su Stresi') {
                     domId = 'mini-chart-akis';
-                    opt = { tooltip: {trigger: 'axis'}, legend: {data:['Geçmiş (1990)', 'Güncel (2024)'], textStyle: {color:'#ddd'}}, xAxis: {type: 'category', data: ['Oca','Şub','Mar','Nis','May','Haz'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Aylık Debi', axisLabel: {color: '#ddd'}}, series: [{name: 'Geçmiş (1990)', type: 'line', data: [120, 150, 200, 350, 280, 150], itemStyle: {color: '#555'}}, {name: 'Güncel (2024)', type: 'line', data: [110, 180, 280, 190, 120, 80], itemStyle: {color: '#00BFFF'}, smooth: true}] };
-                } else if(label === 'Toprak Nemi Doygunluğu') {
+                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['Kullanılabilir Su', 'Tarımsal Tüketim'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'hm³', axisLabel: {color: '#ddd'}}, series: [{type: 'bar', data: [{value: 7890, itemStyle: {color: '#00BFFF'}}, {value: 5917, itemStyle: {color: '#ff4444'}}], label: {show:true, position:'top', color:'#fff'} }] };
+                } else if(label === 'Yer Altı Suyu (YAS) Çekilim Hızı') {
                     domId = 'mini-chart-nem';
-                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', boundaryGap: false, data: ['Ilkbahar', 'Yaz', 'Sonbahar', 'Kış'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Nem (%)', max: 50, axisLabel: {color: '#ddd'}}, series: [{type: 'line', data: [35, 12, 18, 25], areaStyle: {color: 'rgba(0,191,255,0.2)'}, itemStyle: {color: '#00BFFF'}, smooth: true, markLine: {data:[{yAxis:15, name:'Solma Noktası'}], label:{formatter:'Solma Sınırı'}, lineStyle:{color:'#ff4444'}}} ] };
-                } else if(label === 'Ekosistem Canlılığı') {
+                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['2000', '2005', '2010', '2015', '2020', '2024'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Fiili Çekim (hm³)', axisLabel: {color: '#ddd'}, max: 2000}, series: [{name: 'YAS Çekimi', type: 'line', data: [350, 420, 500, 580, 650, 691], smooth: true, itemStyle: {color: '#FFA500'}, areaStyle: {color: 'rgba(255, 165, 0, 0.3)'}, markLine: {data:[{yAxis:1794, name:'Emniyetli Rezerv'}], label:{formatter:'Emniyet Sınırı (1794)'}, lineStyle:{color:'#ff4444'}}} ] };
+                } else if(label === 'Yüzey Suyu ve Akım Kaybı') {
                     domId = 'mini-chart-ekosistem';
-                    opt = { tooltip: {trigger: 'item'}, series: [{type: 'pie', radius: ['40%', '70%'], itemStyle: {borderRadius: 5, borderColor: '#fff', borderWidth: 2}, label: {color:'#ddd'}, data: [{value: 35, name: 'Korunan Kuş', itemStyle:{color:'#00BFFF'}}, {value: 65, name: 'Risk Altında', itemStyle:{color:'#ff4444'}}] }] };
+                    opt = { tooltip: {trigger: 'item'}, series: [{type: 'pie', radius: ['40%', '70%'], itemStyle: {borderRadius: 5, borderColor: '#fff', borderWidth: 2}, label: {color:'#ddd'}, data: [{value: 1048, name: 'Cansuyu', itemStyle:{color:'#00BFFF'}}, {value: 465, name: 'Buharlaşma', itemStyle:{color:'#ff4444'}}, {value: 28, name: 'Transfer', itemStyle:{color:'#FFA500'}}] }] };
                 }
             } else if(basinName === 'Fırat-Dicle Havzası') {
-                if(label === 'Hidroelektrik Enerji') {
+                if(label === 'Tarımsal Su Stresi') {
                     domId = 'mini-chart-enerji';
-                    opt = { tooltip: {}, xAxis: {type: 'category', data: ['2020', '2022', '2024', '2026'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Enerji (TWh)', axisLabel: {color: '#ddd'}}, series: [{type: 'bar', data: [18.5, 17.2, 16.0, 14.8], itemStyle: {color: '#00BFFF'}}] };
-                } else if(label === 'Toplam Su Hacmi') {
+                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['Hedeflenen', 'Sulanan'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Hektar', axisLabel: {color: '#ddd'}}, series: [{type: 'bar', data: [{value: 1100000, itemStyle: {color: '#00BFFF'}}, {value: 675250, itemStyle: {color: '#ff4444'}}], label: {show:true, position:'top', color:'#fff'} }] };
+                } else if(label === 'Yer Altı Suyu (YAS) Çekilim Hızı') {
                     domId = 'mini-chart-hacim';
-                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['2005', '2010', '2015', '2020', '2025'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'Kayıp km³', axisLabel: {color: '#ddd'}}, series: [{type: 'line', data: [-20, -50, -80, -110, -140], itemStyle: {color: '#FFA500'}, smooth: true, areaStyle: {color: 'rgba(255,165,0,0.3)'}}] };
-                } else if(label === 'Hidro-Politik Risk') {
+                    opt = { tooltip: {trigger: 'axis'}, xAxis: {type: 'category', data: ['2005', '2010', '2015', '2020', '2024'], axisLabel: {color: '#ddd'}}, yAxis: {type: 'value', name: 'TWSA Anomalisi', axisLabel: {color: '#ddd'}}, series: [{name: 'Rezerv Anomalisi', type: 'line', data: [-15, -35, -60, -90, -120], itemStyle: {color: '#FFA500'}, smooth: true, areaStyle: {color: 'rgba(255,165,0,0.3)'}}] };
+                } else if(label === 'Yüzey Suyu ve Akım Kaybı') {
                     domId = 'mini-chart-politik';
-                    opt = { tooltip: {formatter: '{a} <br/>{b} : {c}'}, series: [{ name: 'Gerilim Endeksi', type: 'gauge', min:0, max:10, splitNumber:5, radius: '85%', center: ['50%', '55%'], progress: {show: true, width: 10, itemStyle: {color: '#ff4444'}}, detail: {valueAnimation: true, formatter: '{value}/10', color: '#fff', offsetCenter: [0, '40%']}, title: {offsetCenter: [0, '80%'], color: '#aaa', fontSize: 13}, data: [{value: 8.5, name: 'Risk Endeksi'}], axisLine: {lineStyle: {width: 10}} }] };
+                    opt = { tooltip: {trigger: 'item'}, series: [{type: 'pie', radius: ['40%', '70%'], itemStyle: {borderRadius: 5, borderColor: '#fff', borderWidth: 2}, label: {color:'#ddd'}, data: [{value: 2000, name: 'Buharlaşma Kaybı', itemStyle:{color:'#ff4444'}}, {value: 1500, name: 'İletim Kaybı', itemStyle:{color:'#FFA500'}}, {value: 8500, name: 'Enerji & Sulama', itemStyle:{color:'#00BFFF'}}] }] };
                 }
             }
             
@@ -3672,6 +3912,7 @@ const basinMenuItems = {
                 { id: 'map-wrapper', navId: 'nav-home' },
                 { id: 'dashboard-section', navId: 'nav-sim' },
                 { id: 'choropleth-section', navId: 'nav-choro' },
+                { id: 'risk-analysis-section', navId: 'nav-risk' },
                 { id: 'report-section', navId: 'nav-report' },
                 { id: 'contact-section', navId: 'nav-contact' },
                 { id: 'data-section', navId: 'nav-data' }
@@ -3755,6 +3996,108 @@ const basinMenuItems = {
                 btn.style.opacity = '1';
                 btn.disabled = false;
             });
+        });
+        function initRiskChart() {
+            const dom = document.getElementById('risk-echarts-container');
+            if(!dom) return;
+            const myChart = echarts.init(dom, 'dark');
+            const option = {
+                backgroundColor: 'transparent',
+                tooltip: {
+                    trigger: 'item',
+                    formatter: function(params) {
+                        return `<strong style="color:${params.color};">${params.seriesName}</strong><br/>
+                                <span>${params.data.basin} | Risk: %${params.value}</span>`;
+                    }
+                },
+                legend: { show: false },
+                grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+                xAxis: {
+                    type: 'category',
+                    data: ['Konya Kapalı Havzası', 'Fırat-Dicle Havzası', 'Kızılırmak Havzası'],
+                    axisLabel: { color: '#fff', fontSize: 13, fontWeight: 'bold' }
+                },
+                yAxis: {
+                    type: 'value',
+                    name: 'Risk Oranı (%)',
+                    max: 100,
+                    axisLabel: { color: '#aaa' },
+                    splitLine: { lineStyle: { color: 'rgba(255,255,255,0.1)' } }
+                },
+                series: [
+                    {
+                        name: 'Tarımsal Su Stresi',
+                        type: 'bar',
+                        barGap: '15%',
+                        label: { show: true, position: 'insideBottom', formatter: '{a}', rotate: 90, color: '#fff', fontSize: 13, offset: [0, -10], align: 'left', verticalAlign: 'middle', fontWeight: 'bold', textShadowColor: '#000', textShadowBlur: 3 },
+                        data: [
+                            { value: 80, basin: 'Konya Kapalı Havzası', text: "Yıllık 4.36 milyar m³ yenilenebilir kapasiteye karşın, fiili tüketimin 6.5 milyar m³ seviyesine ulaşması sistemsel bir iflası göstermektedir. Kontrolsüz tarımsal genişleme havzayı yapısal kuraklık rejimine sokmuştur.", itemStyle: {color: '#ff4444'} },
+                            { value: 65, basin: 'Fırat-Dicle Havzası', text: "GAP hedefleri doğrultusunda alanın sadece %60.8'ine sulama altyapısının ulaşmış olması, mevcut basınçlı hatların dışında kalan bölgelerde yoğun bir kontrolsüz kuyu kullanım stresi yaratmaktadır.", itemStyle: {color: '#FFA500'} },
+                            { value: 70, basin: 'Kızılırmak Havzası', text: "Kullanılabilir 7.890 hm³ suyun %75'inden fazlasının doğrudan sulamaya ayrılması, kurak yıllarda alt kıyıdaşlara giden suyu kısıtlayarak yüksek bölgesel kırılganlık yaratmaktadır.", itemStyle: {color: '#FFA500'} }
+                        ]
+                    },
+                    {
+                        name: 'YAS Çekilim Hızı',
+                        type: 'bar',
+                        label: { show: true, position: 'insideBottom', formatter: '{a}', rotate: 90, color: '#fff', fontSize: 13, offset: [0, -10], align: 'left', verticalAlign: 'middle', fontWeight: 'bold', textShadowColor: '#000', textShadowBlur: 3 },
+                        data: [
+                            { value: 95, basin: 'Konya Kapalı Havzası', text: "115.000'i aşkın kaçak kuyu aracılığıyla gerçekleşen dramatik düşüş, yeraltı boşluklarını çökerterek aktif obruk oluşumlarını (jeodezik deformasyon) geri dönülemez şekilde tetiklemektedir.", itemStyle: {color: '#8B0000'} },
+                            { value: 85, basin: 'Fırat-Dicle Havzası', text: "GRACE-FO uydu verilerinin doğruladığı negatif anomali, yetersiz şebeke altyapısından dolayı derin sondajlara yüklenilmesiyle yeraltı rezervlerinin alarm verici hızda tüketildiğini göstermektedir.", itemStyle: {color: '#ff4444'} },
+                            { value: 45, basin: 'Kızılırmak Havzası', text: "Emniyetli işletme rezervinin altında seyreden fiili çekim matematiksel olarak sürdürülebilir görünse de, iklimsel buharlaşmanın beslenim oranını aşması uzun vadeli stres ihtimali barındırmaktadır.", itemStyle: {color: '#00BFFF'} }
+                        ]
+                    },
+                    {
+                        name: 'Yüzey Suyu ve Akım Kaybı',
+                        type: 'bar',
+                        label: { show: true, position: 'insideBottom', formatter: '{a}', rotate: 90, color: '#fff', fontSize: 13, offset: [0, -10], align: 'left', verticalAlign: 'middle', fontWeight: 'bold', textShadowColor: '#000', textShadowBlur: 3 },
+                        data: [
+                            { value: 65, basin: 'Konya Kapalı Havzası', text: "Bölgedeki yüzey sularının doğal akışları kesilerek tarımsal kanallara yönlendirilmesi; Tuz Gölü, Akşehir ve Beyşehir göllerindeki evaporasyon destekli su kaybını aşırı derecede hızlandırmıştır.", itemStyle: {color: '#FFA500'} },
+                            { value: 40, basin: 'Fırat-Dicle Havzası', text: "Baraj yüzeylerindeki net buharlaşma oranlarının muazzam boyutlarına rağmen, Türkiye'nin hidrolik gücünün %27.6'sını karşılayan yapısal regülasyon hacmi mevcudiyetini korumaktadır.", itemStyle: {color: '#00BFFF'} },
+                            { value: 75, basin: 'Kızılırmak Havzası', text: "Barajlardaki 465,61 hm³ yıllık buharlaşma kaybı ve sulama kanallarındaki ciddi iletim deformasyonları, ekolojik cansuyu hedeflerinin karşılanmasını tehlikeye atarak nehir içi habitatta risk boyutuna ulaşmıştır.", itemStyle: {color: '#ff4444'} }
+                        ]
+                    }
+                ]
+            };
+            
+            option.series.forEach(s => {
+                s.itemStyle = { borderRadius: [5, 5, 0, 0] };
+            });
+
+            myChart.setOption(option);
+            
+            myChart.on('mouseover', function (params) {
+                const card = document.getElementById('risk-detail-card');
+                if(!card) return;
+                
+                let val = params.value;
+                let riskLevel = val >= 90 ? 'Kritik-Afet Riski' : (val >= 75 ? 'Afet Boyutu' : (val >= 60 ? 'Yüksek Risk' : 'Yönetilebilir Baskı'));
+                let badgeClass = val >= 90 ? 'badge-critical' : (val >= 75 ? 'badge-disaster' : (val >= 60 ? 'badge-high' : 'badge-manageable'));
+                
+                document.getElementById('rd-basin-name').innerText = params.data.basin;
+                document.getElementById('rd-param-name').innerText = params.seriesName;
+                document.getElementById('rd-desc').innerText = params.data.text;
+                document.getElementById('rd-score-value').innerText = '%' + val;
+                
+                let badgeEl = document.getElementById('rd-badge');
+                badgeEl.innerText = riskLevel;
+                badgeEl.className = 'rd-badge ' + badgeClass;
+                badgeEl.style.background = 'rgba(0,0,0,0.5)';
+                badgeEl.style.borderColor = params.color;
+                badgeEl.style.color = params.color;
+                if(val >= 75) badgeEl.style.boxShadow = '0 0 10px ' + params.color;
+                else badgeEl.style.boxShadow = 'none';
+
+                card.style.display = 'block';
+                card.style.borderColor = params.color;
+                card.style.boxShadow = '0 5px 25px ' + params.color + '33'; // 33 for 20% opacity hex
+            });
+
+            window.addEventListener('resize', function() { myChart.resize(); });
+        }
+        
+        // Init chart after load
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(initRiskChart, 500);
         });
     </script>
 </body>
