@@ -1,0 +1,220 @@
+﻿PARAMETRE
+ 
+- TARIMSAL SU STRES¦
+Konya Kapal² Havzas²
+ 
+ 
+Durum Ízeti:
+ Konya Kapal² Havzas²'n²n y²ll²k yenilenebilir g³venli su kapasitesi 4.36 milyar m│ seviyesindedir. Ancak g³ncel fiili t³ketim, bu s³rd³r³lebilirlik s²n²r²n² dramatik ÷l³de a■arak y²ll²k ortalama 6.5 milyar m│'e ula■m²■t²r.
+Kritik Tehdit (Kaak Ãekim):
+ Sistemdeki bu devasa su a²­²n²n temel nedeni, kontrol edilemeyen ve say²s² 115.000'i bulan kaak yeralt² suyu kuyular²d²r. Yaln²zca bu izinsiz kuyular arac²l²­²yla her y²l yakla■²k 2.375 milyar m│ su rezervlerden fazladan ekilmektedir. Bu a■²r² ve plans²z tar²msal t³ketim, Karasal Su Depolama (TWSA) seviyelerini t³ketmekte ve havza genelinde geri d÷nd³r³lemez jeodezik deformasyonlara (obruk olu■umlar²na) zemin haz²rlamaktad²r.
+Veri Do­rulama:
+ KOSK¦ ve KOSAM Havza Su Y÷netimi Raporlar².
+F²rat-Dicle Havzas²
+Durum Ízeti:
+ G³neydo­u Anadolu Projesi'nin (GAP) temel eksenini olu■turan sulama yat²r²mlar²nda, 2024 y²l² sonu itibar²yla 
+675.250 hektar
+ alan sulamaya a²lm²■t²r. Bu rakam, projenin nihai hedefi olan 
+1,1 milyon hektar²n
+ yakla■²k 
+%60,8
+'ine ula■²ld²­²n² g÷stermektedir. Ancak depolama yap²lar² (barajlar) %91,2 oran²nda tamamlanm²■ken, sulama ■ebekelerinin geriden gelmesi havzada bir "su kullan²m bask²s²" yaratmaktad²r.
+     
+Kritik Stres Fakt÷rleri :
+Sulama A²­² ve Ìebeke Gecikmesi:
+ Planlanan 1,1 milyon hektarl²k hedefe ula■mak iin hala yakla■²k 436.000 hektarl²k bir alan²n ■ebeke in■aat²na ihtiyac² vard²r. Barajlarda su tutulmas²na ra­men tarlalara ula■t²r²lamamas², mevcut sulanan alanlarda a■²r² su kullan²m²na ve verimsiz sulama pratiklerine yol amaktad²r.
+Enerji-Tar²m Rekabeti:
+ 2024 y²l²nda T³rkiye'nin hidrolik enerjisinin 
+%27,6
+'s² (20,6 milyar kWh) bu havzadan kar■²lanm²■t²r. Bu devasa enerji ³retimi, ÷zellikle kurak d÷nemlerde suyun tar²msal sulama iin mi yoksa t³rbinler iin mi kullan²laca­² konusunda sekt÷rel bir stres (Conflict of Use) yaratmaktad²r.
+Sosyo-Ekonomik Bask²:
+ B÷lge n³fusunun ³lke iindeki pay² %11,1'e y³kselmi■, hayvanc²l²k faaliyetleri (k³³kba■ say²s² 10 milyonu a■m²■t²r) devasa art²■ g÷stermi■tir. Artan n³fus ve hayvansal ³retim, tar²msal su b³tesi ³zerinde Konya havzas²ndakine benzer bir "k²s²tl² kaynak-y³ksek talep" stresi olu■turmaktad²r.
+Veri Do­rulama:
+ 2024-2028 GAP Eylem Plan² ve GAP ¦daresi 2024 Sonu G³ncel Verileri.
+K²z²l²rmak Havzas²:
+ 
+Durum Ízeti:
+ K²z²l²rmak Havzas²Æn²n toplam su potansiyeli 8.782,68 hm│ iken, teknik ve ekonomik olarak 
+kullan²labilir su potansiyeli 7.890,70 hm│
+ olarak belirlenmi■tir. Havzadaki tar²msal faaliyetler, bu potansiyelin %75'inden fazlas²n² do­rudan kullanmakta ve su b³tesi ³zerinde ana bask² unsuru olu■turmaktad²r.
+Kritik Stres Fakt÷rleri
+: 
+Buharla■ma ve ¦letim Kay²plar²:
+ Havza su b³tesi hesaplamalar²nda g÷l, baraj ve g÷let y³zeylerinden gerekle■en net buharla■ma y²ll²k 
+465,61 hm│
+ gibi ciddi bir seviyededir. A²k kanal sulama sistemleri nedeniyle tarlaya ula■ana kadar ya■anan kay²plar, kullan²labilir suyun verimini d³■³rmektedir.
+Havzalar Aras² Transfer:
+ Havzadan di­er b÷lgelere yap²lan y²ll²k 
+28,82 hm│
+ su transferi ve mevcut suyun %75'inin tar²ma ayr²lmas², ÷zellikle kurak d÷nemlerde Karasal Su Depolama (TWSA) b³tesinde sekt÷rel bir daralmaya yol amaktad²r.
+S³rd³r³lebilirlik Riski:
+ Toplam potansiyelin s²n²r²na yakla■an tar²msal kullan²m, a■a­² havzadaki (Bafra ve Ãar■amba ovalar²) ekosistem suyu ihtiyac² ile tar²msal sulama aras²nda hassas bir denge stresi yaratmaktad²r.
+Veri Do­rulama:
+ T.C. Tar²m ve Orman Bakanl²­² SYGM - K²z²l²rmak Havzas² Nehir Havzas² Y÷netim Plan² (Tablo 10: Mevcut Su Potansiyeli).
+PARAMETRE 
+2 û
+ 
+YER ALTI SUYU (YAS) ÃEK¦L¦M HIZI
+K²z²l²rmak Havzas²:
+Durum Ízeti:
+ K²z²l²rmak Havzas²'n²n emniyetli yeralt² suyu i■letme rezervi 
+1.794,28 hm│
+ olarak belirlenmi■ olup, bu miktar havzan²n toplam su potansiyelinin yakla■²k %20'sine tekab³l etmektedir. Yeralt² suyu, ÷zellikle y³zey sular²n²n yetersiz kald²­² i kesimlerdeki tar²msal ³retim iin stratejik bir yedek rezerv g÷revi g÷rmektedir.
+Kritik Stres Fakt÷rleri:
+Rezerv Kullan²m Oran²:
+ Havza genelinde yeralt² suyundan fiili ekim miktar² yakla■²k 
+691,07 hm│
+ seviyesindedir. Bu miktar emniyetli rezerv s²n²rlar² ierisinde g÷r³nse de, tar²msal su talebinin %75'i bulmas² kurak periyotlarda bu rezerv ³zerindeki bask²y² h²zla art²rmaktad²r.
+¦klimsel Hassasiyet:
+ Y³zey suyu potansiyelindeki azalmalar ve y³ksek buharla■ma oranlar² (y²ll²k 465,61 hm│), iftileri ikincil kaynak olarak yeralt² suyuna y÷neltmekte; bu durum TWSA (Karasal Su Depolama) b³tesinde yerel bazl² negatif anomalilere yol amaktad²r.
+Beslenim ve De■arj Dengesi:
+ Havzadaki yeralt² suyu beslenimi b³y³k oranda ya­²■lara ba­l²d²r; ancak ya­²■²n buharla■ma kar■²s²ndaki yetersizli­i, yeralt² suyu rezervlerinin yenilenme h²z²n² bask²layarak uzun vadeli s³rd³r³lebilirlik riski olu■turmaktad²r.
+Veri Do­rulama:
+ T.C. Tar²m ve Orman Bakanl²­² SYGM - K²z²l²rmak Havzas² Nehir Havzas² Y÷netim Plan² (
+Tablo 10: Mevcut Su Potansiyeli
+ g÷rselindeki No: 2 ve No: 9 verileri).
+Konya Kapal² Havzas²
+Durum Ízeti:
+ T³rkiyeÆnin en b³y³k kapal² havzas² olan Konya, yeralt² sular²ndaki dramatik ekilme nedeniyle ciddi bir ekolojik risk alt²ndad²r. TEMA Vakf² verilerine g÷re havzada sulu tar²m alanlar²n²n son 10 y²lda 
+%40
+ artmas², su b³tesini s³rd³r³lemez bir noktaya ta■²m²■t²r. Bu kontrols³z kullan²m devam ederse, havzan²n 50 y²l iinde tar²m yap²lamaz hale gelece­i ÷ng÷r³lmektedir.
+Kritik Veriler ve Bulgular:
+Y²ll²k ve Toplam Kay²p:
+ A■²r² sulama nedeniyle yeralt² su seviyesi y²ll²k ortalama 
+70 cm
+ ile 
+1 metre
+ aras²nda d³■mektedir. 1974-2009 y²llar² aras²nda 
+20-25 metre
+ olan toplam ekilme, g³ncel akademik verilere g÷re baz² b÷lgelerde 
+40 metreyi
+ a■m²■t²r.
+Su ¦htiyac² Dengesi:
+ B÷lgenin y²ll²k ya­²■ ortalamas² 
+283,9 mm
+ iken, ■eker pancar² gibi yayg²n ³r³nlerin su ihtiyac² 
+825 mm
+'dir; bu a²k tamamen yeralt² sular²ndan kar■²lanmaktad²r.
+Obruk Olu■umu:
+ Yeralt² suyunun h²zla ekilmesi, kireta■² tabakalar²n²n ÷kmesine yol aarak havzada her y²l onlarca yeni 
+obruk
+ olu■umunu tetiklemektedir.
+Veri Do­rulama (Referanslar):
+▄st³n, A., vd. (2007). Konya Kapal² Havzas²nda Yeralt² Suyu Ãekilmesi ve Olas² Sonular²n Jeodezik Y÷ntemlerle ¦zlenmesi
+,
+ TEMA Vakf² CROP-MAL Projesi (S³rd³r³lebilir Arazi Y÷netimi) Raporu
+F²rat-Dicle Havzas²
+       
+Durum Ízeti:
+ F²rat-Dicle Havzas², T³rkiyeÆnin en zengin yer³st³ su potansiyeline sahip olmas²na ra­men, sulama altyap²s²ndaki gecikmeler nedeniyle yeralt² sular² ³zerinde ciddi bir bask² olu■maktad²r. GAP kapsam²nda enerji yat²r²mlar² 
+%91,2
+ gibi y³ksek bir oranda tamamlanm²■ken, sulama ■ebekelerinin 
+%60,8
+ seviyesinde kalmas² iftileri derin sondajlara ve yeralt² suyuna y÷neltmektedir.
+Kritik Veriler ve Bulgular:
+Sondaj Ba­²ml²l²­²:
+ Sulama ana kanallar²n²n tarlalara ula■mad²­² ³st platolarda (÷zellikle Mardin-K²z²ltepe ve Ìanl²urfa-Harran), tar²msal ³retimin devaml²l²­² tamamen yeralt² suyu ekimine ba­l² hale gelmi■tir.
+TWSA ve Negatif Anomaliler:
+ Y³zey sular²n²n yetersiz kald²­² kurak d÷nemlerde yap²lan a■²r² ekimler, b÷lgenin GRACE uydu
+ 
+verilerinde (Karasal Su Depolama - TWSA) s³rekli negatif de­erler ve k³tle kayb² g÷stermesinin temel nedenidir.
+M³lkiyet ve Teknoloji Fakt÷r³:
+ B÷lgedeki iftilerin 
+%81,5
+'inin 10 hektardan k³³k topraklara sahip olmas², modern bas²nl² sulama sistemlerine gei■i zorla■t²rmakta ve yeralt² suyu kullan²m verimlili­ini d³■³rmektedir.
+Enerji-Tar²m Rekabeti:
+ Havzada ³retilen hidroelektrik enerjinin T³rkiye toplam²ndaki pay² 
+%27,6
+'d²r; bu devasa ³retim hedefi, kurak y²llarda suyun tar²msal sulama yerine enerjiye ayr²lmas²na, dolay²s²yla tar²mda yeralt² suyuna olan stresin artmas²na yol aar.
+Veri Do­rulama (Referanslar)
+ T.C. GAP B÷lge Kalk²nma ¦daresi, 
+GAP 2024 Sonu G³ncel Durum ve Eylem Plan² Verileri
+, 
+Su Politikalar² Derne­i (SPD), 
+GAP 2025 Sulama Hedefleri ve B÷lgesel Kalk²nma Analizi
+.
+PARAMETRE 
+3
+ û
+Y▄ZEY SUYU VE AKIM KAYBI
+Konya Kapal² Havzas²
+D
+urum Ízeti:
+Konya Kapal² Havzas² (KKH), sular²n² denize bo■altamayan, i drenajl² bir yap²ya sahiptir. Havzan²n y²ll²k ya­²■ ortalamas² 
+283,9 mm
+ iken, a²k su y³zeylerinden gerekle■en buharla■ma bu miktar²n ok ³zerindedir. Bu durum, Karasal Su Depolama (TWSA) b³tesinde y³zey suyunun pay²n² her geen y²l azaltmaktad²r.
+Kritik Veriler ve Bulgular:
+Mavi T³nel (G÷ksu Transferi):
+ Havzan²n y³zey suyu yetersizli­ini gidermek amac²yla Akdeniz'e d÷k³len sular²n bir k²sm², Mavi T³nel vas²tas²yla havzaya aktar²lmaktad²r. Y²ll²k tahsis hedefi yakla■²k 
+414 milyon 
+metrek³p
+ seviyesindedir.
+Y³zey Ak²■²n²n (Runoff) Kesilmesi:
+ Havzada sulu tar²m alanlar²n²n son 10 y²lda 
+%40
+ artmas², y³zey sular²n²n do­al yataklar²ndan tar²msal kanallara ekilmesine neden olmu■tur. Bu durum Tuz G÷l³, Bey■ehir ve Ak■ehir gibi sulak alanlar²n beslenimini kritik seviyede d³■³rmektedir.
+Buharla■ma Kayb²:
+ Havzadaki baraj ve g÷let y³zeyleri, y³ksek s²cakl²klar nedeniyle her y²l milyonlarca metrek³p suyun sisteme
+ 
+dahil olamadan atmosfere kar²■mas²na sebep olan bir "kay²p y³zeyi" olu■turmaktad²r.
+Veri Do­rulama 
+: 
+ T.C. Tar²m ve Orman Bakanl²­², 
+Konya Kapal² Havzas² Nehir Havzas² Y÷netim Plan²
+. 
+,
+DS¦ Genel M³d³rl³­³, 
+Konya-Ãumra Projesi (KOP) Mavi T³nel Sistemi ¦■letme Raporlar²
+.TEMA Vakf², 
+CROP-MAL Projesi Sonu Bildirgesi
+. 
+F²rat-Dicle Havzas²
+Durum Ízeti:
+T³rkiye'nin en y³ksek y³zey ak²■²na sahip havzas²nda kay²plar, suyun miktar²yla de­il; devasa baraj g÷llerindeki buharla■ma ve sulama iletim hatlar²ndaki verimsizliklerle ilgilidir.
+Kritik Veriler ve Bulgular:
+Rezervuar Y³zeyi Kay²plar²:
+ Atat³rk, Keban ve Karakaya gibi devasa barajlar²n toplam y³zey alan²ndan her y²l yakla■²k 
+2 milyar $m^3$
+ su buharla■maktad²r.
+¦letim Altyap²s²:
+ 2024 sonu verilerine g÷re 
+1.496.265 metre
+ ana kanal uzunlu­una ula■²lan havzada, a²k kanal sistemleri nedeniyle tarlaya ula■ana kadar ciddi oranda ak²m kayb² ya■anmaktad²r.
+Hidroelektrik Etkisi:
+ T³rkiye enerji ³retiminin 
+%27,6
+'s²n² kar■²layan bu havzada, suyun barajlarda enerji iin ÷nceliklendirilmesi, tar²msal sulama mevsiminde nehir yata­² ak²■²nda (runoff) yapay bir daralma yaratmaktad²r.
+Veri Do­rulama
+:
+ 
+T.C. GAP B÷lge Kalk²nma ¦daresi Ba■kanl²­², 
+GAP 2024 Y²l² Faaliyet ve Durum Raporu
+.
+, 
+T.C. Tar²m ve Orman Bakanl²­², 
+F²rat-Dicle Havzas² Kurakl²k Y÷netim Plan²
+.
+ 
+K²z²l²rmak Havzas²:
+Durum Ízeti:
+ K²z²l²rmak'ta y³zey suyu kayb², resmi "Mevcut Su Potansiyeli" tablolar²nda net buharla■ma ve ekosistem pay² olarak belgelenmi■tir.
+Kritik Veriler ve Bulgular:
+Net Buharla■ma:
+ Baraj ve g÷let y³zeylerinden gerekle■en y²ll²k net buharla■ma miktar² 
+465,61 hm│
+'t³r.
+Ekolojik Ak²■ (Cansuyu):
+ Nehir yata­²ndaki do­al ya■am²n korunmas² iin y²ll²k 
+1.048,26 hm│
+ suyun ak²■ta kalmas² zorunlu tutulmu■tur; bu miktar sulama pay²n² do­rudan etkilemektedir.
+Havzalar Aras² Transfer:
+ Havzadan di­er b÷lgelere y²ll²k 
+28,82 hm│
+ su ²k²■² yap²lmaktad²r.
+Veri Do­rulama 
+:
+T.C. Tar²m ve Orman Bakanl²­² SYGM, 
+K²z²l²rmak Havzas² Nehir Havzas² Y÷netim Plan²
+ (
+Tablo 10: Mevcut Su Potansiyeli
+).
